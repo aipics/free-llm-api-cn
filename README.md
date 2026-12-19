@@ -136,6 +136,7 @@
 - 想统一管理多家 Key，建议用 OneAPI / NewAPI 做中转，或直接在 Cherry Studio 里逐个填。
 - 免费站点普遍有 **RPM（每分钟请求）与 RPD（每日请求）限制**，超限报 429，重试或换站即可。
 - 上下文长度、模型名大小写、Base URL 结尾斜杠都可能踩坑，报错优先检查这三项。
+- 语音、图片、视频、GPU 算力等更多免费额度平台，可查 [免费 AI 额度目录](https://freeai.yandongli.eu.org/)：190 个服务每周复核，标注注册方式、绑卡要求、额度数字与国内直连（核验 2026-12-19），数据集开源于 [aipics/free-ai-quotas](https://github.com/aipics/free-ai-quotas)。
 
 ## 四、免责声明
 
